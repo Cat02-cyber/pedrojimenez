@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedro Jiménez | UX/UI Designer</title>
+    <!-- Fuentes: Inter para el cuerpo y soporte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Smooth Scroll: Biblioteca Lenis (Usada en portafolios tipo Dousan) -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+</head>
+
+<body>
+    <!-- Pantalla de Carga (Loader inicial) -->
+    <div class="loader">
+        <div class="loader-content">Pedro Jiménez <span>© 2026</span></div>
+    </div>
+
+    <!-- Cursor Personalizado -->
+    <div class="custom-cursor"></div>
+
+    <!-- Navegación -->
+    <header class="navbar fade-down-intro">
+        <a href="#" class="logo">PJ.</a>
+        <nav class="nav-links">
+            <a href="#proyectos">Proyectos</a>
+            <a href="#sobre-mi">Sobre Mí</a>
+            <a href="#contacto">Contacto</a>
+            <button id="theme-toggle" class="theme-btn" aria-label="Cambiar tema">
+                <!-- Modo oscuro icono -->
+                <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <!-- Modo claro icono -->
+                <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" style="display: none;">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Sección Inicial (Hero) -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="overflow-hidden">
+                <h1 class="hero-title reveal-text">Pedro Jiménez</h1>
+            </div>
+            <div class="overflow-hidden">
+                <p class="hero-subtitle reveal-text" style="transition-delay: 0.15s;">Estudiante de Diseño Digital |
+                    Aspirante a Diseñador UX/UI</p>
+            </div>
+        </div>
+        <div class="scroll-indicator fade-up-intro">
+            <span>Scroll para explorar</span>
+            <div class="line"></div>
+        </div>
+    </section>
+
+    <!-- Sección de Proyectos -->
+    <section id="proyectos" class="projects fade-in-section">
+        <h2 class="section-title fade-up">Proyectos</h2>
+
+        <div class="projects-grid">
+            <!-- Proyecto Único: Quester -->
+            <div class="project-card fade-up">
+                <a href="https://imgur.com/a/eiB8Aiu" target="_blank" style="display: block;">
+                    <div class="project-image" data-parallax>
+                        <video autoplay loop muted playsinline class="parallax-img"
+                            src="https://i.imgur.com/VuRwVQD.mp4" poster="https://i.imgur.com/VuRwVQDh.jpg"></video>
+                    </div>
+                </a>
+                <div class="project-info">
+                    <h3>Quester <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg></h3>
+                    <p>App de Diseño • UX/UI</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Sobre Mí -->
+    <section id="sobre-mi" class="about fade-in-section">
+        <div class="about-content">
+            <div class="about-text fade-up">
+                <h2 class="section-title">Sobre Mí</h2>
+                <p class="bio">Soy un estudiante de diseño apasionado por crear experiencias digitales que combinen una
+                    estética refinada con una usabilidad impecable. Creo que un buen diseño debe ser invisible pero
+                    profundamente efectivo.</p>
+
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>Herramientas</h4>
+                        <p>Figma<br>Adobe Photoshop<br>Adobe Illustrator<br>Maze<br>FigJam</p>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Habilidades</h4>
+                        <p>Wireframing<br>Prototipado<br>User Research<br>Diseño Responsivo</p>
+                    </div>
+                </div>
+
+                <!-- El CV ahora solo vive aquí -->
+                <a href="assets/Pedro_Jimenez_CV.pdf" target="_blank" class="download-btn fade-up">
+                    Descargar Currículum
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                </a>
+            </div>
+            <div class="about-image fade-up">
+                <img src="https://i.imgur.com/mNAJGDx.jpeg" alt="Fotografía de Pedro Jiménez">
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="contact fade-in-section">
+        <h2 class="contact-title fade-up">¿Trabajamos juntos?</h2>
+        <a href="mailto:pedroly753@gmail.com" class="contact-email fade-up">Escríbeme <svg width="32" height="32"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+            </svg></a>
+        <div class="contact-links fade-up">
+            <a href="mailto:pedroly753@gmail.com">pedroly753@gmail.com <svg width="12" height="12" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                </svg></a>
+            <a href="https://www.linkedin.com/in/pedro-jos%C3%A9-jimenez-martinez-3b000a260/" target="_blank"
+                rel="noopener noreferrer">LinkedIn <svg width="12" height="12" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                </svg></a>
+            <a href="https://www.behance.net/zoypedroalv" target="_blank" rel="noopener noreferrer">Behance <svg
+                    width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                </svg></a>
+        </div>
+    </section>
+
+    <!-- Footer modificado -->
+    <footer class="footer">
+        <p>&copy; 2026 Pedro Jiménez.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
